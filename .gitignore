@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.pyd
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+
+# Environments
+env/
+venv/
+ENV/
+.venv/
+.env/
+.ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Packages
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Coverage
+htmlcov/
+.coverage
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Data
+
+*.csv
